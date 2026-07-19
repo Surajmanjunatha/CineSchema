@@ -1,4 +1,16 @@
+# Virtual Environment
 .venv/
+
+# Environment Variables
 .env
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
